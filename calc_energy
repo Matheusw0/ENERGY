@@ -1,0 +1,20 @@
+print('='*20)
+
+print("CALCULADORA DE TARIFA DE ENERGIA ELÉTRICA COM BASE EM HORA, KW/H.")
+
+print('='*20)
+
+kwh = float(input('\nDIGITE KW/H: '))
+print('-'*20)
+
+horas = float(input('\nDIGITE A HORAS UTILIZADAS: '))
+print('-'*20)
+
+consumo = kwh * horas
+
+tariff = float(input('\nINSIRA A TARIFA: '))
+print('='*20)
+
+preço = consumo * tariff 
+
+print(f'\nO VALOR DA FATURA DE ENERGIA COM {kwh:.2f} KILOWATTS POr HORA, UTILIZADO POR {horas:.2f} HORAS, SOB UMA TARIFA DE CONSUMO DE R${tariff:.2f} É DE R${preço:.2f}.')
